@@ -1,0 +1,22 @@
+SELECT * FROM mydb.products;
+
+SELECT name, phone FROM mydb.shippers;
+
+SELECT avg(price) FROM products;
+
+SELECT min(price) FROM products;
+
+SELECT max(price) FROM products;
+
+SELECT DISTINCT category_id, price FROM products
+order by price desc
+limit 10
+
+SELECT count(price) FROM products
+where price >= 20 AND price <= 100
+
+SELECT supplier_id, count(price), avg(price) FROM products
+group by supplier_id
+
+SELECT supplier_id, count(price), avg(price) FROM products
+group by supplier_id
